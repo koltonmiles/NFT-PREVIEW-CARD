@@ -1,0 +1,115 @@
+/* .outfit-<uniquifier> {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(217, 54%, 11%);
+  font-family: "Outfit", sans-serif;
+}
+
+.goat-container{
+  background-color: hsl(216, 50%, 16%);
+  width: 320px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+h2{
+  color: hsl(0, 0%, 100%);
+}
+
+.goat-content {
+  margin-top: 20px;
+}
+
+.goat-title {
+  color: hsl(0, 0%, 100%);
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.goat-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  color: hsl(215, 51%, 70%);
+}
+
+.goat-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.price {
+  color: hsl(178, 100%, 50%);
+  font-weight: 600;
+}
+
+.time{
+  color: hsl(215, 51%, 70%);
+}
+
+.goat-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid hsl(215, 32%, 27%);
+}
+
+.goat-footer img {
+  width: 32px;
+  height: 32px;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+
+.goat-footer p{
+  color: hsl(215, 51%, 70%);
+}
+
+.goat-footer span {
+  color: white;
+}
+
+/* Image */
+.goat-image {
+  position: relative;
+  cursor: pointer;
+}
+
+.nft-image {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: hsl(178, 100%, 50%, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  border-radius: 10px;
+}
+
+.goat-image:hover .overlay {
+  opacity: 1;
+}
